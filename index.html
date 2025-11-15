@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agontuk Ghosh - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FFFFFF;
+            color: #111827;
+            margin-top: 5px;
+        }
+
+        h1, h2, h3 {
+            font-weight: 700;
+            color: #111827;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2.25rem;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid #E63956;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        p {
+            font-size: 1.125rem;
+            line-height: 1.7;
+            max-width: 65ch;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem 1rem;
+            background-color: #FFFFFF;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+
+        img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .nav-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #E63956;
+            text-decoration: none;
+            margin-left: 3rem;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            max-width: 2000px;
+        }
+
+        .nav-links li:not(.cta-button) {
+            margin-left: 0;
+            display: inline-block;
+            ;
+        }
+
+        .nav-links a:not(.cta-button) {
+            text-decoration: none;
+            color: #374151;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:not(.cta-button):hover {
+            color: #E63956;
+            display: flexbox;
+            justify-content: space-between;
+        }
+    
+        .cta-button {
+            background-color: #E63956;
+            display: inline-block;
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            margin: 0;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #c92a44;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        section {
+            min-height: calc(100vh - 70px);
+            padding: 1rem 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+        
+        .section-container {
+             max-width: 1000px;
+             margin: 10px auto;
+             width: 100%;
+        }
+
+        #home, #education {
+            background-color: #FFFFFF;
+        }
+
+        #about, #skills {
+            background-color: #F9FAFB;
+        }
+
+        #home h1 {
+            font-size: 3.5rem;
+            padding-top: 200px;
+        }
+
+        #home .subtitle {
+            font-size: 1.5rem;
+            color: #4B5563;
+            margin-bottom: 2rem;
+        }
+
+        .skills-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        
+        .skill-card {
+            background-color: #FFFFFF;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #E5E7EB;
+            transition: all 0.3s ease;
+            width: 420px;
+        }
+        
+        .skill-card:hover {
+            transform: scale(1.03);
+            border: 1px solid #E63956;
+        }
+
+        .skill-card h3 {
+            font-size: 1.25rem;
+            color: #E63956;
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111827;
+            color: #9CA3AF;
+        }
+        
+        @media screen
+            and (max-width: 650px) {
+                nav {
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
+                
+                .nav-links {
+                    flex-direction: column;
+                    width: 100%;
+                }
+                
+                .nav-links li {
+                    margin: 0.5rem 0;
+                }
+            }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#home" class="nav-logo"><img src="pfp.jpg" alt="pfp"></a>
+        
+        <ul class="nav-links">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="projects.html" class="cta-button">View Projects</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="home">
+            <div class="section-container">
+                <h1>Hello, I'm Agontuk Ghosh</h1>
+                Student/Developer
+                <p class="subtitle">I am a student and want to be a Software Developer.</p>
+                <p>I have interest to learn new things and then create products using the things I learn.</p>
+            </div>
+        </section>
+        <section id="about">
+            <div class="section-container">
+                <h2>About Me</h2>
+                <p>Hello! I’m a Computer Science and Engineering student at Delhi Technological University (DTU), passionate about building meaningful digital experiences through clean design, efficient logic, and creative problem-solving.                </p>
+                <p>My goal is to grow as a developer who can blend creativity with technology to build real-world solutions. I'm constantly learning, exploring, and challenging myself to evolve into a versatile software engineer.
+                </p>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="section-container">
+                <h2>Education & Achievements</h2>
+                <div>
+                    <h3>CBSE 10th</h3>
+                    <p style="font-weight: 500; color: #4B5563;">School: HM Education Centre, Hooghly, West Bengal</p>
+                    <p>95.6 percentage</p>
+                </div>
+                <div>
+                    <h3>CBSE 10+2</h3>
+                    <p style="font-weight: 500; color: #4B5563;">School: HM Education Centre, Hooghly, West Bengal</p>
+                    <p>89.2 percentage</p>
+                </div>
+                <div>
+                    <h3>JEE Mains</h3>
+                    <p style="font-weight: 500; color: #4B5563;">All India Rank: 5678</p>
+                </div>
+                <div>
+                    <h3>JEE Advanced</h3>
+                    <p style="font-weight: 500; color: #4B5563;">All India Rank: 6685</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="section-container">
+                <h2>Skills</h2>
+                <div class="skills-flex">
+                    <div class="skill-card">
+                        <h3>Python-Basics</h3>
+                        <p>Working with libraries like NumPy and Pandas.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>HTML5 and CSS</h3>
+                        <p>Creating websites using HTML5 and external/internal CSS.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>C Language</h3>
+                        <p>Testing basic Sorting algorithms and file handling.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>SQL</h3>
+                        <p>Linking Python Code and SQL DBMS.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2025 Agontuk Ghosh. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
